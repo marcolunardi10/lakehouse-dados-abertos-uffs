@@ -20,7 +20,7 @@ acessos*.txt
 .streamlit/secrets.toml
 dashboard/.streamlit/secrets.toml
 
-# Dados locais (o data lake vive no Cloudflare R2, nunca no Git)
+# Dados locais
 data/
 *.parquet
 *.duckdb
@@ -29,9 +29,6 @@ data/
 notebooks/**/*.csv
 notebooks/**/*.xlsx
 
-# Documentação interna e material de apoio: ficam só na máquina por enquanto.
-# Para publicar algum depois, basta remover a linha correspondente (ou abrir
-# uma exceção, ex.: `!README.md`) — o arquivo volta a aparecer no `git status`.
 *.md
 !/README.md
 !/docs/arquitetura.md
@@ -41,8 +38,6 @@ notebooks/**/*.xlsx
 evidencias/
 docs/Banca_Marco*.pdf
 
-# Logs — exceto o registro do keep-alive, que o workflow precisa commitar
-# para manter os agendamentos ativos (seção 4.2.8 da proposta)
 *.log
 !.github/keep-alive.log
 
@@ -53,10 +48,10 @@ htmlcov/
 dist/
 build/
 
-# Configuração local do Claude Code (permissões e preferências da máquina)
+# Configuração local do Claude Code
 .claude/settings.local.json
 
-# Redação do TCC: temporários do Office e artefatos de compilação do LaTeX
+# temporários de compilação
 ~$*
 *.tmp
 *.aux
@@ -70,7 +65,7 @@ build/
 *.synctex.gz
 *.toc
 
-# Texto do TCC II em LaTeX: escrito aqui e levado ao Overleaf, fora do repositório
+# arquivos auxiliares de redação
 redacao/
 
 # Sistema operacional / editores
